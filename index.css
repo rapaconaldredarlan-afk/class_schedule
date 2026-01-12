@@ -1,0 +1,68 @@
+body{
+    text-align: center;
+    background-image: url("images/mountain.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;    
+}
+
+button{
+    font-family: serif;
+    font-weight: bold;
+    margin: 20px;
+    padding: 20px 50px;
+    cursor: pointer;
+    border-radius: 20px
+}
+
+#schedule{
+    margin-top: 40px;
+    padding: 20px;
+    background-color: white;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);          
+    -webkit-backdrop-filter: blur(10px);  
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    background-color: white;
+}
+
+th {
+    background-color: #ddd;
+}
+
+.monday{
+    background-color: #476bff;
+}
+
+.tuesday{
+    background-color: #ff157a;
+}
+
+.wednesday{
+    background-color: orange;
+}
+
+.thursday{
+    background-color: yellow;
+}
+
+.friday{
+    background-color: aqua;
+}
