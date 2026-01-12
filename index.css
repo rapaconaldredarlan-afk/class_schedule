@@ -5,35 +5,41 @@ body{
     background-size: cover;
     background-position: center;
     background-attachment: fixed;    
+    margin: 0;
+    font-family: Arial, sans-serif;
 }
 
 button{
     font-family: serif;
     font-weight: bold;
-    margin: 20px;
-    padding: 20px 50px;
+    margin: 10px;
+    padding: 15px 30px;
     cursor: pointer;
-    border-radius: 20px
+    border-radius: 20px;
+    border: none;
+    color: black;
 }
 
 #schedule{
     margin-top: 40px;
     padding: 20px;
-    background-color: white;
-    width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 15px;
-    background: rgba(255, 255, 255, 0.25);
+    background-color: rgba(255, 255, 255, 0.25);
     backdrop-filter: blur(10px);          
     -webkit-backdrop-filter: blur(10px);  
     border: 1px solid rgba(255, 255, 255, 0.3);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    width: 90%; 
+    max-width: 800px; 
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    overflow-x: auto; 
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
+    min-width: 400px; 
 }
 
 th, td {
@@ -41,6 +47,7 @@ th, td {
     padding: 10px;
     text-align: center;
     background-color: white;
+    font-size: 14px;
 }
 
 th {
@@ -65,4 +72,26 @@ th {
 
 .friday{
     background-color: aqua;
+}
+
+@media screen and (max-width: 600px){
+    button {
+        padding: 10px 15px;
+        font-size: 12px;
+        margin: 5px;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+    #schedule {
+        padding: 15px;
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
 }
